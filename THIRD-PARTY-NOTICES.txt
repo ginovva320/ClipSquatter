@@ -1,0 +1,8 @@
+ClipSquatter includes third-party software.
+
+HandBrakeCLI 1.12.0
+  Copyright (C) the HandBrake Team and contributors.
+  Licensed under the GNU General Public License, version 2 (see licenses\HandBrake-COPYING.txt).
+  Included unmodified, as a separate program that ClipSquatter runs.
+  Source code: https://github.com/HandBrake/HandBrake/releases/tag/1.12.0
+  Website:     https://handbrake.fr
