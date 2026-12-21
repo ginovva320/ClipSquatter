@@ -274,7 +274,7 @@ sealed class AppController
         try
         {
             Clipboard.SetFileDropList(new StringCollection { item.Entry.Output! });
-            FlashMessage("Copied. Paste it into Discord, an email or a chat.");
+            FlashMessage("Copied. Paste it into Discord.");
         }
         catch (Exception ex)
         {

@@ -127,7 +127,7 @@
                                             <Setter Property="FontSize" Value="13" />
                                         </Style>
                                     </StackPanel.Resources>
-                                    <Button Content="&#xE8C8;" ToolTip="Copy (then paste into Discord, email…)"
+                                    <Button Content="&#xE8C8;" ToolTip="Copy (then paste into Discord)"
                                             Click="Copy_Click" Visibility="{Binding IsDone, Converter={StaticResource Visible}}" />
                                     <Button Content="&#xE838;" ToolTip="Show in folder"
                                             Click="ShowInFolder_Click" Visibility="{Binding IsDone, Converter={StaticResource Visible}}" />

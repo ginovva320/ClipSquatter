@@ -2,7 +2,7 @@
 
 ClipSquatter sits in your Windows system tray and shrinks new videos into small, shareable MP4s, automatically.
 Point it at the folder your clips get saved to (game captures, phone imports, screen recordings) and every new
-video gets a copy under 25 MB (or under 10 MB, if you pick that), ready to paste into a chat or an email.
+video gets a copy under 25 MB (or under 10 MB, if you pick that), ready to paste straight into Discord.
 
 It uses [HandBrake](https://handbrake.fr)'s "Social" presets under the hood, so the results look as good as they
 can at that size. You don't need HandBrake installed.
@@ -23,8 +23,7 @@ No admin rights needed. It installs for your user only and starts with Windows. 
   in the background at low priority. A notification pops up when it's ready.
 - **Left-click the tray icon** to open the window: what's converting now (with progress and time left), what's
   next in line, and everything converted so far.
-- **Copy** next to a converted video puts the file on your clipboard. Paste it straight into Discord, an email or
-  a chat.
+- **Copy** next to a converted video puts the file on your clipboard. Paste it straight into Discord.
 - **Originals are never touched.** Shareable copies go to their own folder (default: `Videos\Shareable`).
 
 ### How it picks the format
